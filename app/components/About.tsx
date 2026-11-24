@@ -4,7 +4,7 @@ export default function About() {
   return (
     <section id="about" className="max-w-[70ch] text-muted">
       {about.map((paragraph) => (
-        <p key={paragraph} className="mb-2">
+        <p key={paragraph} className="mb-5">
           {paragraph}
         </p>
       ))}
