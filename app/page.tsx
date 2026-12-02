@@ -29,7 +29,7 @@ export default function Home() {
             </a>
           </div>
         </div>
-        <Image
+        {/* <Image
           src="/about/IMG_5987.png"
           alt={name}
           width={701}
@@ -37,7 +37,7 @@ export default function Home() {
           unoptimized
           priority
           className="h-auto w-64 shrink-0 rounded-md"
-        />
+        /> */}
       </header>
 
       <Experience />
