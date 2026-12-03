@@ -29,15 +29,15 @@ export default function Home() {
             </a>
           </div>
         </div>
-        {/* <Image
-          src="/about/IMG_5987.png"
+        <Image
+          src="/about/IMG_5801.jpg"
           alt={name}
           width={701}
           height={624}
           unoptimized
           priority
           className="h-auto w-64 shrink-0 rounded-md"
-        /> */}
+        />
       </header>
 
       <Experience />
