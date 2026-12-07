@@ -11,8 +11,10 @@ export default function Home() {
     <main className="mx-auto max-w-[680px] px-4 py-14 sm:py-20">
       <header className="flex flex-col-reverse gap-6 sm:flex-row sm:items-start sm:justify-between">
         <div>
-          <h1 className="mb-6 font-display text-5xl tracking-tight text-accent">{name}</h1>
-          {tagline && <p className="mb-2 text-lg">{tagline}</p>}
+          <div className="mb-6">
+            <h1 className="font-display text-5xl tracking-tight text-accent">{name}</h1>
+            {tagline && <p className="mt-1 text-sm text-muted">{tagline}</p>}
+          </div>
           <About />
           <div className="mt-6 flex flex-wrap gap-6">
             <a href={`mailto:${email}`} className={contactLink}>

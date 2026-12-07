@@ -32,10 +32,8 @@ export const email ="zechariahwang@gmail.com";
 // ];
 
 export const about = [
-  "im a 2b mechatronics student at waterloo. currently on wat.ai as an ml engineer, developing deployment models for cloth and deformation systems. most recently i was at robim, a robotics startup where i built the entire robotics ai vision pipline from scratch.",
-  "i began robotics through vex, where i led eclipse (210z) to become the #1 team in alberta, and 6th in canada (top 0.2% globally). since then, ive expanded into everything robotics related, from controls to ml, and robotics deployment.",
-  "in my spare time, you can find me playing basketball, or running a game of siege. ",
-  "- zechariah wang",
+  "im robotics engineer and mechatronics student at uwaterloo.",
+  "interested in robotics, controls, and physical ai. you can reach me at zechariahwang@gmail.com or any of my socials.",
 ];
 
 export const skills: { label: string; items: string[] }[] = [
@@ -57,7 +55,7 @@ export const experiences: Experience[] = [
   {
     role: "robotics ml engineer",
     company: "wat.ai",
-    period: "may 2026 - present",
+    period: "may 2026 - dec 2026",
     location: "waterloo, on",
     summary: "world models and vlas.",
     skills: ["mujoco", "pytorch", "gymnasium"],
@@ -114,6 +112,22 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
   {
+    id: "worldfold",
+    title: "WorldFold Robotics",
+    tagline: "WAT.ai Research Project (S26 Cohort)",
+    category: "robotics",
+    technologies: ["isaacsim", "mujoco", "pytorch"],
+    image: "/projects/worldfold.png",
+    paragraphs: [
+      "WorldFold is a WAT.ai research project teaching two SO-101 robot arms to fold cloth. The goal is a closed-loop policy that performs a quarter fold with a friction gripper, where the cloth is held by contact alone instead of being welded to the fingers in simulation.",
+      "We started in MuJoCo with a half fold and an imitation learning pipeline: a scripted expert, behavior cloning, DAgger, a diffusion policy, and a vision student that works from sensor input only. The best policy with privileged state succeeds on 99.5% of easy evaluation episodes, and the vision student on 94%. We also trained an RSSM world model over the cloth's surface-angle field.",
+      "The active work is in Isaac Sim with PhysX particle cloth, where a residual RL policy learns corrections on top of a scripted expert. Training runs on WATcloud GPUs with several copies of the scene in parallel. The half fold reaches our 1 cm alignment bar in its best episodes, and the quarter fold is still in progress.",
+      "On hardware, the half fold runs on two real SO-101 arms, guided by an iPhone's camera and LiDAR, alongside two-arm teleop with a leader arm or a gamepad. At the end-of-term showcase, after DAgger tuning, the real arms completed around 92% of half folds with no feedback from humans.",
+    ],
+    githubUrl: "https://github.com/atkamel/WorldFold",
+    liveUrl: "https://www.youtube.com/shorts/S6u7f9GR-rQ",
+  },
+  {
     id: "reflex",
     title: "reflex ai",
     tagline: "hack the north 2026 winner.",
@@ -132,7 +146,7 @@ export const projects: Project[] = [
   {
     id: "argus",
     title: "argus ugv",
-    tagline: "autonomous unmanned ground vehicle acquired by exia labs (a16z).",
+    tagline: "ugv acquired by exia labs (a16z). Earned $25000.",
     category: "robotics",
     technologies: ["ros2", "gazebo", "nvidia jetson", "velodyne lidar", "anduril lattice", "tak"],
     image: "/projects/atv.png",
@@ -219,24 +233,22 @@ export const projects: Project[] = [
     image: "/projects/westmechpic.png",
     paragraphs: [
       "Western Mechatronics is a student run robotics company with over $110,000 in annual revenue, 100 members, and partnerships with Google, TC Energy, and The Calgary Stampede. We run summer camps, workshops, and competitions for students across Calgary.",
-      "I have been a part of the company since its original creation in 2019, and am responsible for development of the company's software platform. Currently, I am developing a fullstack parent/student portal using Next.js and MongoDB for students to view their progress and upcoming competitions, as well as scheduling and registration for meetings and other events.",
-      "Outside of software, I am also a mentor for the students at WestMech, and have taught over 25+ teams about the fundamentals of robotics and programming.",
+      "I have been a part of the company since its original creation in 2019, and was the lead for the company's software platform. Outside of software, I am also a mentor for the students at WestMech, and have taught over 25+ teams about the fundamentals of robotics and programming.",
     ],
     githubUrl: "https://github.com/westmech",
     liveUrl: "https://westernmech.ca",
   },
-  {
-    id: "mecha-mayhem",
-    title: "mecha mayhem",
-    tagline: "canada's largest robotics tournament.",
-    category: "fullstack",
-    technologies: ["react", "next.js", "tailwind", "python"],
-    image: "/projects/original.jpg",
-    paragraphs: [
-      "Mecha Mayhem is Canada's largest robotics tournament, with over 3000 attendees and 200+ teams from middle school, high school, and university. I am a member on the software team, primarily dealing with fullstack and competition analysis.",
-      "I developed an award and team data analytics tool using the RobotEvents API, which displays metrics and stats of competition vitals, including team performances, awards given out, and other miscellaneous information.",
-    ],
-    githubUrl: "https://github.com/westmech/Mecha-Mayhem-Frontend-2025",
-    liveUrl: "https://www.mechamayhem.ca/",
-  },
+  // {
+  //   id: "mecha-mayhem",
+  //   title: "mecha mayhem",
+  //   tagline: "canada's largest robotics tournament.",
+  //   category: "fullstack",
+  //   technologies: ["react", "next.js", "tailwind", "python"],
+  //   paragraphs: [
+  //     "Mecha Mayhem is Canada's largest robotics tournament, with over 3000 attendees and 200+ teams from middle school, high school, and university.",
+  //     "I won the competition in 2023.",
+  //   ],
+  //   githubUrl: "https://github.com/westmech/Mecha-Mayhem-Frontend-2025",
+  //   liveUrl: "https://www.mechamayhem.ca/",
+  // },
 ];
