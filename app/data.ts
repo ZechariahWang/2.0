@@ -31,11 +31,6 @@ export const email ="zechariahwang@gmail.com";
 //   "i now attend the university of waterloo for mechatronics engineering.",
 // ];
 
-export const about = [
-  "im robotics engineer and mechatronics student at uwaterloo.",
-  "interested in robotics, controls, and physical ai. you can reach me at zechariahwang@gmail.com or any of my socials.",
-];
-
 export const skills: { label: string; items: string[] }[] = [
   { label: "robotics", items: ["ros2", "linux", "docker", "microcontrollers", "soc"] },
   { label: "ai / ml", items: ["pytorch", "opencv", "sb3", "pybullet", "gymnasium"] },
