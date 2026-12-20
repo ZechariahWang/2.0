@@ -2,6 +2,7 @@ import Image from "next/image";
 import About from "./components/About";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
+import Link from "next/link";
 import { email, githubUrl, linkedinUrl, name, tagline, youtubeUrl } from "./data";
 
 const contactLink = "whitespace-nowrap border-b border-border pb-0.5 text-sm hover:border-foreground";
@@ -11,6 +12,14 @@ export default function Home() {
     <main className="mx-auto max-w-[680px] px-4 py-14 sm:py-20">
       <header className="flex flex-col-reverse gap-6 sm:flex-row sm:items-start sm:justify-between">
         <div>
+          <div className="flex flex-wrap gap-6 mb-2">
+            <Link href="/" className={contactLink}>
+            home
+            </Link>
+            <Link href="/other" className={contactLink}>
+            other
+            </Link>
+          </div>
           <div className="mb-6">
             <h1 className="font-display text-5xl tracking-tight text-accent">{name}</h1>
             {tagline && <p className="mt-1 text-sm text-muted">{tagline}</p>}
