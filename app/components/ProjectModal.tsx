@@ -66,13 +66,13 @@ export default function ProjectModal({
           <p className="text-xs text-muted">{project.technologies.join(" · ")}</p>
 
           {(project.githubUrl || project.liveUrl) && (
-            <div className="mt-4 flex gap-4 text-muted">
+            <div className="mt-4 flex gap-4">
               {project.githubUrl && (
                 <a
                   href={project.githubUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="hover:underline"
+                  className="text-link hover:underline"
                 >
                   github
                 </a>
@@ -82,7 +82,7 @@ export default function ProjectModal({
                   href={project.liveUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="hover:underline"
+                  className="text-link hover:underline"
                 >
                   live
                 </a>

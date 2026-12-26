@@ -6,7 +6,7 @@ import Other from "../components/Other";
 import Image from "next/image";
 import Link from "next/link";
 
-const contactLink = "whitespace-nowrap border-b border-border pb-0.5 text-sm hover:border-foreground";
+const contactLink = "whitespace-nowrap border-b border-border pb-0.5 text-sm text-link hover:border-foreground";
 
 export default function OtherPage() {
   return (

@@ -1,6 +1,6 @@
 import { email } from "../data";
 
-const inlineLink = "border-b border-border font-bold hover:border-foreground";
+const inlineLink = "text-link border-b border-border font-bold hover:border-foreground";
 
 export default function About() {
   return (
